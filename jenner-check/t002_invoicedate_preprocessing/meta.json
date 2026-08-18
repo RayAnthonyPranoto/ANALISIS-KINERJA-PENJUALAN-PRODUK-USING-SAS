@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_invoicedate_preprocessing",
+  "source_file": "00000066655-Ray Anthony Pranoto UAS IS429 BDA Even Lab 2023-2024/UAS_IS429_ BDA_PLAN STEP.sas",
+  "source_blob_sha": "c1fb63e30bd9dfbc5ec95d3f6f333cb75006ccdf",
+  "source_commit": "695c858eaeb0687d370cafa881d140b6a0c0d92b",
+  "notes": "CASL 'session server;' script that drives three DATA steps against a live CAS session via dataStep.runCode, each one a quoted code= string reading/writing the same intermediate CASUSER table. The CASL wiring only makes sense against a running CAS server, but the three DATA step bodies are ordinary SAS and are chained here into one standalone DATA step over a plain WORK table: (1) parse the raw 'Invoice Date' text into a real SAS date via INPUT(...,ANYDTDTE9.) and drop rows where it did not parse, (2) drop the intermediate text column and Retailer ID, (3) derive month_year via INTNX('year', InvoiceDate, 0, 'B'). This matches the shape the repo's own preprocessed CSV documents as the pipeline's output (InvoiceDate parsed, Retailer ID dropped, month_year added). Verified with 10 mock input rows (one with a blank Invoice Date) against 9 output rows, 0 missing InvoiceDate post-filter."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T15:04:21Z",
+  "_captured_run_id": "r_f82dd386f7ed47379505370ea979b8d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.sales_sample (12 rows, 11 columns).",
+    "NOTE: Wrote work.scored (12 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 10 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

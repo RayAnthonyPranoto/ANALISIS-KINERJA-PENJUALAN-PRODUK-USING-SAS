@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.sales_data
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.sales_data (10 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.sales_data_new
+
+
+NOTE: Read 10 rows from work.sales_data.
+NOTE: Wrote work.sales_data_new (9 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Sales data after InvoiceDate preprocessing (parse + drop + month_year).
+NOTE: PROC PRINT data=work.sales_data_new
+
+NOTE: PROC PRINT completed: 9 observations printed, 7 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

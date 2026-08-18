@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_decision_tree_sales_level",
+  "source_file": "00000066655-Ray Anthony Pranoto UAS IS429 BDA Even Lab 2023-2024/Decision tree - Sales_Level 1.sas",
+  "source_blob_sha": "153d7c1e8abd5376fd50a1616dd9e65053daf7e7",
+  "source_commit": "695c858eaeb0687d370cafa881d140b6a0c0d92b",
+  "notes": "SAS Viya 'Generated Scoring Code' fragment (23-node, depth-6 decision tree scoring Sales_Level from Price per Unit / Units Sold / Total Sales) originally written to be pasted into a proc cas; fcmpact.runProgram routineCode string against a live CAS session table. The node-traversal logic (temporary arrays, labeled goto loop, threshold if/else chain, and the I_Sales_Level / P_Sales_LevelHigh / P_Sales_LevelLow score outputs) is copied verbatim and wrapped in an ordinary DATA step over 12 mock sales rows shaped like the repo's sales_data (Sebelum Di preprocessing).csv (Retailer/Region/Product/Price per Unit/Units Sold/Total Sales schema). The trailing Visual-Analytics-only block (source lines 406-413) that immediately re-drops and renames those same outputs into VA-internal suffixed names was omitted as VA-rendering glue with no standalone purpose. Verified against hand-computed expected node paths for all 12 sample rows (9 High / 3 Low), matching the captured PROC FREQ crosstab exactly."
+}

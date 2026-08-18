@@ -1,0 +1,24 @@
+                         Sales data after InvoiceDate preprocessing (parse + drop + month_year)
+
+
+    Retailer        InvoiceDate  month_year     Region               Product  Total Sales  Sales_Level
+------------  -----------------  ----------  ---------  --------------------  -----------  -----------
+Walmart           June 17, 2021     JAN2021  Southeast  WomensApparel               22454  High
+WestGear          July 16, 2021     JAN2021  South      WomensApparel               16789  Low
+SportsDirect    August 25, 2021     JAN2021  South      MensStreetFootwear           7000  Low
+FootLocker       March 10, 2020     JAN2020  Northeast  MensStreetFootwear          19096  High
+WestGear       January 11, 2021     JAN2021  Midwest    WomensStreetFootwear         6375  Low
+Amazon           April 10, 2021     JAN2021  Midwest    WomensStreetFootwear         8500  Low
+Walmart       February 21, 2021     JAN2021  South      WomensApparel                8500  Low
+Walmart             May 3, 2020     JAN2020  Northeast  MensStreetFootwear          20160  High
+Kohls         September 2, 2021     JAN2021  West       MensAthleticFootwear        16500  High
+
+                                    InvoiceDate parse coverage after the filter step
+
+                                                  The MEANS Procedure
+
+ Variable           N   N Miss
+ -----------------------------
+ InvoiceDate        9        0
+ -----------------------------
+
